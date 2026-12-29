@@ -20,6 +20,8 @@ Cinq thèmes de couleur, des fenêtres façon verre, des filtres pour le daltoni
 
 Ces outils ont été vérifiés par le calcul (`node tests/vision.js`), pas encore avec des personnes concernées. **Si tu es daltonien ou dyslexique, ton avis est précieux** : ouvre un ticket pour dire ce qui t'aide ou te gêne. Ils ne remplacent pas un avis médical.
 
+Sur un ordinateur sans carte graphique, un filtre de couleurs peut rendre les pages très animées moins fluides. La police et l'espacement n'ont pas cet effet.
+
 ## Essayer
 
 Télécharge le projet et ouvre `index.html` dans ton navigateur : tu changes de thème, d'opacité et d'aides en direct.
@@ -60,9 +62,13 @@ Toutes les couleurs sont aussi dans `palettes.json`.
 - Le thème « Contraste élevé » reste toujours opaque.
 - L'effet verre se coupe tout seul si le système demande moins de transparence.
 
+## Participer
+
+Envie d'aider ? Un avis, un problème repéré, une idée de thème ou une correction : tout est utile, même sans savoir programmer. Tout est expliqué dans [CONTRIBUER.md](CONTRIBUER.md).
+
 ## Et AuroraOS ?
 
-AuroraOS est développé par une seule personne et n'est pas encore public. Ce dépôt en partage la partie visuelle et des outils d'accessibilité.
+AuroraOS est privé pour le moment et développé par une seule personne. Ce dépôt en partage la partie visuelle et des outils d'accessibilité : c'est ici, et seulement ici, que l'on peut participer. Les dons, eux, servent au développement d'AuroraOS.
 
 *Né de la passion d'un seul, pensé pour le plaisir de tous.*
 
