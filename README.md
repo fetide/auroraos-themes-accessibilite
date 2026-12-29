@@ -64,11 +64,11 @@ Toutes les couleurs sont aussi dans `palettes.json`.
 
 ## Participer
 
-Envie d'aider ? Un avis, un problème repéré, une idée de thème ou une correction : tout est utile, même sans savoir programmer. Tout est expliqué dans [CONTRIBUER.md](CONTRIBUER.md).
+**Une idée est une aide aussi**, autant qu'un don. Je suis seul sur ce projet et je ne peux pas penser à tout. Un avis, un problème repéré, une idée pour ce dépôt ou pour AuroraOS, une correction : tout est utile, même sans savoir programmer. Tout est expliqué dans [CONTRIBUER.md](CONTRIBUER.md).
 
 ## Et AuroraOS ?
 
-AuroraOS est privé pour le moment et développé par une seule personne. Ce dépôt en partage la partie visuelle et des outils d'accessibilité : c'est ici, et seulement ici, que l'on peut participer. Les dons, eux, servent au développement d'AuroraOS.
+AuroraOS est privé pour le moment et développé par une seule personne. Ce dépôt en partage la partie visuelle et des outils d'accessibilité : c'est ici que l'on peut proposer des modifications. Pour AuroraOS, je m'occupe seul du code, mais **toutes les idées sont les bienvenues** : ouvre un ticket. Les dons servent à son développement.
 
 *Né de la passion d'un seul, pensé pour le plaisir de tous.*
 

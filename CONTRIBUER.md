@@ -8,7 +8,7 @@ Ouvre un ticket (onglet *Issues*) pour :
 
 - **donner ton avis**, surtout si tu es daltonien ou dyslexique : quel réglage t'aide, lequel te gêne, sur quel écran ;
 - **signaler un problème**, avec une capture d'écran si possible ;
-- **proposer une idée** de thème ou de réglage.
+- **proposer une idée**, pour ce dépôt ou pour AuroraOS : un besoin, une envie, quelque chose qui te gêne au quotidien. Pas besoin de savoir comment la réaliser.
 
 Un ticket est public : n'y mets pas d'information de santé ou personnelle que tu ne veux pas montrer.
 
@@ -25,4 +25,4 @@ Ta contribution sera partagée sous la même licence que le projet, la licence M
 
 ## Ce qui n'est pas ici
 
-Les contributions concernent uniquement ce dépôt. AuroraOS lui-même est privé et développé par DonFetide seul.
+Les modifications de code concernent uniquement ce dépôt. AuroraOS lui-même est privé et développé par DonFetide seul. Tes idées pour AuroraOS sont les bienvenues. Toutes seront lues, mais toutes ne pourront pas être retenues.
