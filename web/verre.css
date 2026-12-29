@@ -1,0 +1,10 @@
+/* Effet verre : ajoute class="verre" à une fenêtre. L'opacité vient de themes.js. Licence MIT. */
+.verre {
+  background: color-mix(in srgb, var(--surface) var(--opacite, 58%), transparent);
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--border-strong);
+  border-radius: 14px;
+}
+@media (prefers-reduced-transparency: reduce) {
+  .verre { background: var(--surface); backdrop-filter: none; }
+}

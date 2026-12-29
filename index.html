@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thèmes et accessibilité d'AuroraOS</title>
+<link rel="stylesheet" href="web/themes.css"><link rel="stylesheet" href="web/verre.css">
+<link rel="stylesheet" href="web/accessibilite.css">
+<script src="web/themes.js"></script><script src="web/accessibilite.js"></script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--text);font:17px/1.5 "Noto Sans",system-ui,sans-serif;
+  background:radial-gradient(60% 50% at 75% 15%,var(--btn-2),transparent),radial-gradient(55% 60% at 20% 85%,var(--btn-1),transparent),var(--bg)}
+:root[data-theme=contraste] body{background:#000}
+main{max-width:1080px;margin:auto;padding:clamp(24px,5vw,56px) 20px;display:grid;gap:22px}
+h1{margin:0;font-size:clamp(30px,5vw,46px);line-height:1.1}p{margin:0}h2{margin:0 0 10px;font-size:20px;color:var(--title-1)}
+.choix{display:flex;flex-wrap:wrap;gap:10px}
+button{font:inherit;min-height:44px;padding:8px 18px;border-radius:10px;border:1px solid var(--border-strong);background:var(--bg-elev);color:var(--text);cursor:pointer}
+button[aria-pressed=true],.ok{background:var(--btn-1);color:var(--btn-text);border-color:var(--btn-1)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.deux{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
+.verre{padding:22px}.doux{color:var(--text-muted)}label{display:block;margin-bottom:6px}input{width:100%;height:32px;accent-color:var(--accent-strong)}
+pre{margin:0;font:15px/1.6 "JetBrains Mono","Noto Sans Mono",monospace;white-space:pre-wrap}
+</style>
+</head>
+<body><main>
+<h1>Thèmes et accessibilité d'AuroraOS</h1>
+<div class="choix" role="group" aria-label="Thème" id="themes"></div>
+<div class="verre"><label for="o">Opacité des fenêtres : <b id="v"></b></label><input id="o" type="range" min="15" max="100"><p class="doux" id="note"></p></div>
+<div class="deux">
+<section class="verre"><h2>Une fenêtre</h2><p>Le texte courant doit rester facile à lire.</p><p class="doux">Le texte secondaire aussi.</p><br><div class="choix"><button class="ok">Accepter</button><button>Non merci</button></div></section>
+<section class="verre"><h2>Un terminal</h2><pre><span style="color:var(--accent)">~</span> bonjour
+<span style="color:var(--ok)">prêt</span>  <span style="color:var(--warn)">attention</span>  <span style="color:var(--danger)">erreur</span>  <span style="color:var(--info)">info</span></pre></section>
+</div><div class="deux">
+<section class="verre"><h2>Voir les couleurs</h2><div class="choix" role="group" aria-label="Daltonisme" id="vision"></div><br><label for="i">Force de la correction : <b id="iv"></b></label><input id="i" type="range" min="0" max="100"><p class="doux">Protan et deutan : rouge et vert se confondent. Tritan : bleu et vert se confondent.</p></section>
+<section class="verre"><h2>Lire plus facilement</h2><div class="choix" role="group" aria-label="Police" id="police"></div><br><div class="choix" role="group" aria-label="Espacement" id="espacement"></div><br><p>Le chat dort près de la fenêtre pendant que la pluie tombe doucement sur le jardin.</p></section>
+</div>
+</main>
+<script>
+const LIB={vision:{aucun:'Aucun filtre',protan:'Protan',deutan:'Deutan',tritan:'Tritan'},police:{standard:'Police normale',opendyslexic:'OpenDyslexic'},espacement:{normal:'Espacement normal',large:'Large','tres-large':'Très large'}};
+const NOMS={violet:'Violet',nuit:'Nuit',aube:'Aube',emeraude:'Émeraude',contraste:'Contraste élevé'},$=i=>document.getElementById(i);
+function montrer(){const a=AuroraThemes.lire(),c=a.theme==='contraste';$('o').value=a.opacite;$('o').disabled=c;$('v').textContent=(c?100:a.opacite)+' %';$('note').textContent=c?'En contraste élevé, les fenêtres restent opaques pour rester lisibles.':'';
+ for(const b of $('themes').children)b.setAttribute('aria-pressed',b.dataset.t===a.theme)}
+for(const t of AuroraThemes.THEMES){const b=document.createElement('button');b.dataset.t=t;b.textContent=NOMS[t];b.onclick=()=>{AuroraThemes.choisir({theme:t});montrer()};$('themes').append(b)}
+$('o').oninput=e=>{AuroraThemes.choisir({opacite:+e.target.value});montrer()};montrer();
+function acces(){const a=AuroraAcces.lire();for(const k in LIB)for(const b of $(k).children)b.setAttribute('aria-pressed',b.dataset.v===a[k]);$('i').value=a.intensite;$('i').disabled=a.vision==='aucun';$('iv').textContent=a.intensite+' %'}
+for(const k in LIB)for(const v in LIB[k]){const b=document.createElement('button');b.dataset.v=v;b.textContent=LIB[k][v];b.onclick=()=>{AuroraAcces.choisir({[k]:v});acces()};$(k).append(b)}
+$('i').oninput=e=>{AuroraAcces.choisir({intensite:+e.target.value});acces()};acces();
+</script></body></html>

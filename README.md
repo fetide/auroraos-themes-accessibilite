@@ -1,0 +1,73 @@
+# Thèmes et accessibilité d'AuroraOS
+
+Cinq thèmes de couleur, des fenêtres façon verre, des filtres pour le daltonisme et des aides à la lecture pour la dyslexie, tirés d'**AuroraOS**, un système d'exploitation à qui l'on parle, pensé pour tout le monde.
+
+![Le thème Violet](captures/violet.png)
+
+| Nuit | Aube |
+|---|---|
+| ![Nuit](captures/nuit.png) | ![Aube](captures/aube.png) |
+| **Émeraude** | **Contraste élevé** |
+| ![Émeraude](captures/emeraude.png) | ![Contraste élevé](captures/contraste.png) |
+
+## Accessibilité
+
+![Filtre pour le daltonisme et aides à la lecture](captures/accessibilite.png)
+
+**Daltonisme.** Trois filtres, `protan`, `deutan` et `tritan`, décalent les couleurs confondues vers des couleurs mieux distinguées. Les gris ne changent pas. La force se règle de 0 à 100 %. Ils partent du modèle de vision de [Machado, Oliveira et Fernandes (2009)](https://doi.org/10.1109/TVCG.2009.113).
+
+**Dyslexie.** Deux niveaux d'espacement entre les lettres, les mots et les lignes, et la police OpenDyslexic en option. L'effet varie d'une personne à l'autre : chaque réglage s'essaie séparément.
+
+Ces outils ont été vérifiés par le calcul (`node tests/vision.js`), pas encore avec des personnes concernées. **Si tu es daltonien ou dyslexique, ton avis est précieux** : ouvre un ticket pour dire ce qui t'aide ou te gêne. Ils ne remplacent pas un avis médical.
+
+## Essayer
+
+Télécharge le projet et ouvre `index.html` dans ton navigateur : tu changes de thème, d'opacité et d'aides en direct.
+
+## Utiliser
+
+**Sur une page web**
+
+```html
+<link rel="stylesheet" href="web/themes.css">
+<link rel="stylesheet" href="web/verre.css">
+<link rel="stylesheet" href="web/accessibilite.css">
+<script src="web/themes.js"></script>
+<script src="web/accessibilite.js"></script>
+```
+
+```js
+AuroraThemes.choisir({ theme: 'nuit' });   // violet, nuit, aube, emeraude, contraste
+AuroraThemes.choisir({ opacite: 40 });     // de 15 à 100 %
+AuroraAcces.choisir({ vision: 'deutan' }); // aucun, protan, deutan, tritan
+AuroraAcces.choisir({ police: 'opendyslexic', espacement: 'large' });
+```
+
+Ajoute `class="verre"` à une fenêtre pour lui donner l'effet verre.
+
+**Dans le terminal [foot](https://codeberg.org/dnkl/foot)** : copie un fichier de `terminal-foot/` vers `~/.config/foot/foot.ini`. Garde une copie de l'ancien avant.
+
+**Dans [labwc](https://labwc.github.io/)** : copie un dossier de `labwc/` dans `~/.local/share/themes/`, puis indique son nom dans `rc.xml` :
+
+```xml
+<theme><name>AuroraOS-nuit</name></theme>
+```
+
+Toutes les couleurs sont aussi dans `palettes.json`.
+
+## Lisibilité
+
+- Le thème « Contraste élevé » reste toujours opaque.
+- L'effet verre se coupe tout seul si le système demande moins de transparence.
+
+## Et AuroraOS ?
+
+AuroraOS est développé par une seule personne et n'est pas encore public. Ce dépôt en partage la partie visuelle et des outils d'accessibilité.
+
+*Né de la passion d'un seul, pensé pour le plaisir de tous.*
+
+## Licence
+
+[MIT](LICENSE) : tu peux utiliser, modifier et partager ces thèmes, en gardant la mention de licence.
+
+La police OpenDyslexic, d'Abbie Gonzalez, est sous [licence SIL OFL](polices/LICENCE-OpenDyslexic.txt).

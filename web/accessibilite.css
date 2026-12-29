@@ -1,0 +1,10 @@
+/* Aides à la lecture : police et espacement. À utiliser avec accessibilite.js. Licence MIT.
+   OpenDyslexic : licence SIL OFL, voir polices/LICENCE-OpenDyslexic.txt. */
+@font-face { font-family: "OpenDyslexic"; src: url("../polices/OpenDyslexic-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "OpenDyslexic"; src: url("../polices/OpenDyslexic-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+:root[data-police="opendyslexic"] :is(body, button, input, select, textarea) { font-family: "OpenDyslexic", "Noto Sans", sans-serif; }
+/* L'espace entre les mots grandit avec celui des lettres, sinon les mots se collent. */
+:root[data-espacement="large"] body { letter-spacing: 0.06em; word-spacing: 0.18em; line-height: 1.7; }
+:root[data-espacement="tres-large"] body { letter-spacing: 0.12em; word-spacing: 0.32em; line-height: 1.95; }
+:root:is([data-espacement="large"], [data-espacement="tres-large"]) :is(button, input, select, textarea) { letter-spacing: inherit; word-spacing: inherit; }
+:root:is([data-espacement="large"], [data-espacement="tres-large"]) :is(p, li) { text-align: start; hyphens: none; max-width: 65ch; }
