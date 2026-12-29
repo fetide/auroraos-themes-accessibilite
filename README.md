@@ -1,5 +1,7 @@
 # Thèmes et accessibilité d'AuroraOS
 
+**[Voir la présentation d'AuroraOS en vidéo](https://fetide.github.io/auroraos-themes-accessibilite/presentation/)** · [Essayer les thèmes en direct](https://fetide.github.io/auroraos-themes-accessibilite/)
+
 Cinq thèmes de couleur, des fenêtres façon verre, des filtres pour le daltonisme et des aides à la lecture pour la dyslexie, tirés d'**AuroraOS**, un système d'exploitation à qui l'on parle, pensé pour tout le monde.
 
 ![Le thème Violet](captures/violet.png)
@@ -75,5 +77,7 @@ AuroraOS est privé pour le moment et développé par une seule personne. Ce dé
 ## Licence
 
 [MIT](LICENSE) : tu peux utiliser, modifier et partager ces thèmes, en gardant la mention de licence.
+
+Le dossier `presentation/` fait exception : la page et la vidéo sont [tous droits réservés](presentation/LICENCE.txt).
 
 La police OpenDyslexic, d'Abbie Gonzalez, est sous [licence SIL OFL](polices/LICENCE-OpenDyslexic.txt).

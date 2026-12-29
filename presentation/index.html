@@ -1,0 +1,90 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AuroraOS</title><meta name="description" content="AuroraOS, un système d'exploitation à qui l'on parle, pensé pour tout le monde.">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c1433;--deep:#080d24;--ink:#f1f3ff;--soft:#bcc5ea;--mint:#7df0c4;--vio:#6a55d8;--line:#2c3a70}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,52px)}h2{font-size:clamp(27px,3.6vw,38px)}h3{font-size:21px}
+p{margin:0;max-width:62ch}a{color:inherit}
+.band{padding:clamp(44px,6vw,80px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
+.hero{position:relative;min-height:640px;overflow:hidden;background:var(--deep)}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{position:relative}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding:14px max(5vw,16px);position:relative}
+nav b{font:600 21px Outfit,sans-serif;margin-right:auto}nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline}
+.hero .txt{padding:46px max(5vw,16px) 250px;position:relative}
+.hero p{margin:18px 0 26px;font-size:19px;max-width:46ch}
+.btn{display:inline-block;background:var(--mint);color:#06281c;font-weight:600;padding:13px 24px;border-radius:10px;text-decoration:none}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:34px}
+.two{grid-template-columns:repeat(2,minmax(0,1fr))}.more{margin-top:44px}.mat{margin-top:36px;padding-top:22px;border-top:1px solid var(--line)}.cfg{margin-top:56px;font-size:24px}.spec{margin-top:18px;border-top:1px solid var(--line);padding-top:22px}.spec strong{font:600 38px/1.1 Outfit,sans-serif;color:var(--mint)}.three p{color:var(--soft);margin-top:10px}
+.talk{background:var(--vio)}.talk .in{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+.talk p{margin-top:16px}.avatar{grid-column:1/-1;border-top:1px solid #9d8df0;padding-top:30px}.av{font-size:24px}.av+p{margin-top:10px}
+.chat{background:var(--deep);border-radius:16px;padding:22px;display:grid;gap:12px}
+.chat p{margin:0;padding:11px 16px;border-radius:14px;max-width:84%}
+.me{background:#33448a;justify-self:end}.au{background:#e9ecff;color:#141b3f}.chat small{color:var(--soft);font-size:14px}
+ul{margin:14px 0 0;padding:0;list-style:none}li{padding:11px 0;border-top:1px solid var(--line);color:var(--soft)}
+.help{background:var(--mint);color:#06281c}.help .in{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+.help p{margin-top:14px}.help .btn{margin-right:12px;background:#08331f;color:#fff;margin-top:24px}.help li{color:#0b4630;border-color:#3fae83}.help ul{margin:0}
+footer{background:var(--deep);color:var(--soft);padding:26px max(5vw,16px);font-size:15px}
+@media(max-width:760px){.three,.two,.talk .in,.help .in{grid-template-columns:minmax(0,1fr)}nav{column-gap:14px}nav a{font-size:15px}nav b{width:100%}}
+html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+[hidden]{display:none!important}.shot{padding-bottom:0}.shot p{margin:12px 0 28px;color:var(--soft)}.shot video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;border:1px solid var(--line);background:#0c1433;box-shadow:0 24px 60px #0008}.shot img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:left;border-radius:14px;border:1px solid var(--line);box-shadow:0 24px 60px #0008}@media(max-width:760px){.shot img{aspect-ratio:4/5}}.big{font-size:21px;margin-top:20px;max-width:58ch}.big b{color:var(--mint)}details{margin-top:44px;border:1px solid var(--line);border-radius:12px;padding:0 22px}summary{cursor:pointer;padding:16px 0;font-weight:600}details ul{margin:0 0 12px}details b{color:var(--ink)}.chat .t1{font-size:13px}.chat .t2{font-size:19px}.chat .t3{font-size:25px;line-height:1.35}.help .pas{font:600 23px/1.3 Outfit,sans-serif}</style></head><body>
+<header class="hero">
+<svg viewBox="0 0 1200 760" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs>
+<linearGradient id="s" x2="0" y2="1"><stop stop-color="#080d24"/><stop offset="1" stop-color="#233a80"/></linearGradient>
+<linearGradient id="a" x2="0" y2="1"><stop stop-color="#7d62ea" stop-opacity="0"/><stop offset=".55" stop-color="#7d62ea" stop-opacity=".55"/><stop offset="1" stop-color="#7df0c4" stop-opacity=".9"/></linearGradient>
+<linearGradient id="b" x2="0" y2="1"><stop stop-color="#3fb8c9" stop-opacity="0"/><stop offset="1" stop-color="#7df0c4" stop-opacity=".6"/></linearGradient>
+<linearGradient id="f" gradientUnits="userSpaceOnUse" x1="565" x2="960"><stop stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient><mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="760"><path fill="url(#f)" d="M400 0h800v760H400z"/></mask><linearGradient id="w" x2="0" y2="1"><stop stop-color="#3c8f9f"/><stop offset="1" stop-color="#0c1433"/></linearGradient></defs>
+<path fill="url(#s)" d="M0 0h1200v760H0z"/><g id="st" fill="#fff"></g>
+<g mask="url(#m)"><path fill="url(#b)" d="M380 190C560 90 640 260 800 170S1080 60 1200 130V390C1080 330 960 440 800 420S560 380 380 470Z"/>
+<path fill="url(#a)" d="M560 110C700 10 760 190 900 90S1110 0 1200 40V330C1110 270 1010 390 880 380S700 330 560 440Z"/></g>
+<path fill="#2b4685" d="M0 590C150 520 230 540 340 570S560 480 700 540 940 460 1200 540V660H0Z"/>
+<path fill="#1a2c62" d="M0 620C200 570 320 610 480 600S760 560 900 600 1090 560 1200 590V680H0Z"/>
+<path fill="url(#w)" d="M0 650H1200V760H0Z"/><path stroke="#a6f7d8" stroke-width="3" stroke-linecap="round" opacity=".6" d="M640 672h210M720 690h260M610 712h130M850 728h170"/>
+<path fill="#080d24" d="M0 690C130 660 260 700 400 735C520 744 580 756 640 760H0Z"/>
+</svg>
+<nav><b>AuroraOS</b><a href="#projet">Le projet</a><a href="#avancee">Où ça en est</a><a href="#soutenir">Soutenir</a></nav>
+<div class="txt"><div class="in"><h1>Un ordinateur à qui l'on parle, tout simplement</h1>
+<p>AuroraOS est un système d'exploitation pensé pour tout le monde, y compris les personnes en situation de handicap. On écrit ou on parle à Aurora, et elle s'occupe du reste.</p>
+<a class="btn" href="#soutenir">Soutenir le projet</a></div></div></header>
+<section class="band shot"><div class="in"><h2>Voyez AuroraOS en action</h2><p>Cette vidéo est un simple aperçu d'AuroraOS, encore en développement : le résultat final pourra être différent. Les avatars et leurs voix ont été créés par IA pour cette vidéo ; le bureau et ses réponses écrites viennent du vrai code d'AuroraOS.</p><video controls playsinline preload="metadata" aria-label="Démonstration d'AuroraOS" poster="affiche.jpg"><source type="video/mp4" src="demo.mp4"><track kind="captions" srclang="fr" label="Français" src="demo.fr.vtt"></video></div></section>
+<section class="band" id="projet"><div class="in"><h2>AuroraOS, c'est quoi au juste ?</h2>
+<p class="big">Ce n'est pas un simple robot qui discute, ni un programme qui exécute des ordres. C'est <b>une interface homme-machine intelligente</b> : quelqu'un entre vous et l'ordinateur, qui comprend ce que vous demandez et s'occupe de la technique.</p>
+<div class="three two">
+<div><h3>Rien à apprendre</h3><p>Le but est de ne jamais avoir de commande à taper ni de réglage à chercher. Vous demandez, Aurora s'en charge.</p></div>
+<div><h3>Pensé pour tout le monde</h3><p>Des filtres pour le daltonisme et des aides à la lecture pour la dyslexie existent déjà. Les sous-titres, l'utilisation sans souris et une écoute patiente quand la parole est difficile sont prévus.</p></div>
+<div><h3>Vous gardez la main</h3><p>Aurora suit des règles fixes. Si elle a un doute sur une action, elle ne la fait pas.</p></div>
+<div><h3>Aurora s'adapte à votre ordinateur</h3><p>Petit portable ou grosse machine, elle est pensée pour voir ce que votre ordinateur sait faire et vous proposer ce qui lui convient. Pas d'essais à faire, et elle n'impose rien.</p></div>
+<div><h3>Même sans Internet</h3><p>Aurora fonctionne directement dans votre ordinateur. Elle peut donc vous répondre sans connexion.</p></div>
+<div><h3>Plusieurs intelligences au choix</h3><p>Une petite IA est déjà fournie. Vous pourrez en choisir d'autres, plus puissantes, dans votre ordinateur ou par Internet. Rien ne passera par Internet sans votre accord.</p></div>
+</div>
+<details><summary>Pour les curieux : les détails techniques</summary><ul>
+<li><b>Ce que ce n'est pas :</b> un bot, un automate ou un « harnais », ces outils qui servent à piloter une IA. AuroraOS est un système complet, avec Aurora comme interface.</li>
+<li><b>Configuration de départ visée :</b> 8 Go de mémoire vive et un processeur à 4 cœurs.</li>
+<li><b>Carte graphique :</b> facultative, mais il est préférable d'en avoir une, même petite. Aurora répondra plus vite.</li>
+<li><b>IA fournie :</b> Qwen3-1.7B, un modèle léger choisi pour tourner même sans carte graphique.</li>
+<li><b>Autres IA :</b> les modèles locaux, cloud ou frontière, parmi les plus avancés du moment, pourront être utilisés. Le cloud restera désactivé par défaut.</li>
+<li><b>Selon le matériel :</b> un gros modèle local demande une machine puissante. Un modèle cloud demande Internet, et souvent un compte payant chez son fournisseur.</li>
+<li><b>Base du système :</b> Linux.</li></ul></details></div></section>
+<section class="band talk"><div class="in"><div><h2>Demander, plutôt que chercher dans les menus</h2><p>Aurora est le personnage du système et votre interlocutrice. Vous dites ce que vous voulez avec vos mots, à l'écrit ou à la voix.</p></div>
+<div class="chat"><p class="me t1">Le texte est trop petit, je lis mal.</p><p class="au t2">Je l'agrandis. Dites-moi quand c'est confortable.</p><p class="me t3">Là, c'est parfait.</p><p class="au t3">C'est noté, je garde ce réglage.</p><small>Exemple imaginé pour illustrer l'idée.</small></div>
+<div class="avatar"><h3 class="av">Votre avatar, avec sa propre voix</h3><p>Aurora est le personnage de départ. Chaque utilisateur aura la possibilité de créer son propre avatar et de lui donner sa propre voix.</p></div></div></section>
+<section class="band" id="avancee"><div class="in"><h2>Où ça en est</h2><div class="three">
+<div><h3>Déjà là</h3><ul><li>Le système démarre sur un vrai PC, jusqu'au bureau</li><li>Il s'installe sur un disque</li><li>Un nouveau bureau est en place</li><li>Il se met à jour sans tout réinstaller</li><li>Des filtres pour le daltonisme et des aides pour la dyslexie, créés à part, à intégrer ensuite</li></ul></div>
+<div><h3>En cours</h3><ul><li>Vérifier la voix, le micro et la mémoire sur le vrai PC</li><li>Rendre le visage d'Aurora plus naturel</li><li>Réduire le temps de démarrage</li></ul></div>
+<div><h3>Prévu ensuite</h3><ul><li>Les autres réglages d'accessibilité</li><li>Le choix entre plusieurs IA, dans l'ordinateur ou par Internet</li><li>La création de son propre avatar, avec sa propre voix</li><li>Une Aurora en 3D</li><li>Un mode immersif, jusqu'au casque de réalité virtuelle : retrouver Aurora dans une pièce en 3D, comme si vous y étiez</li></ul></div></div></div></section>
+<section class="band help" id="soutenir"><div class="in"><div><h2>Donner un coup de pouce</h2><p class="pas">Né de la passion d'un seul, pensé pour le plaisir de tous.</p><p>Le code reste privé pour le moment, mais l'avancée est montrée ici. Si le projet vous parle, vous pouvez aider à le faire grandir de deux façons : avec un don, ou avec une idée.</p><a class="btn" id="don" hidden>Faire un don</a><a class="btn" id="idee" hidden>Proposer une idée</a><p id="bientot"><b>La cagnotte ouvre bientôt.</b></p><p id="bientot2"><b>La boîte à idées ouvre bientôt.</b></p></div>
+<ul><li><b>Vos idées sont une aide aussi.</b> On ne peut pas penser à tout quand on est seul : un besoin, une envie ou une gêne au quotidien peut faire avancer le projet.</li><li><b>Votre don</b> sert à faire avancer le développement d'AuroraOS.</li><li><b>Le montant</b> est libre, et rien n'est obligatoire.</li><li><b>Pas de promesse de date :</b> le projet avance par étapes, et certaines peuvent prendre du temps.</li></ul></div></section>
+<footer>AuroraOS, projet indépendant en développement.</footer>
+<script>
+/* Adresse de la cagnotte : à coller entre les guillemets. Le bouton apparaît alors tout seul. */
+const CAGNOTTE="";
+/* Adresse où proposer une idée, même principe. */
+const IDEES="https://github.com/fetide/auroraos-themes-accessibilite/issues";
+if(CAGNOTTE){don.href=CAGNOTTE;don.hidden=false;bientot.hidden=true}
+if(IDEES){idee.href=IDEES;idee.hidden=false;bientot2.hidden=true}
+{let h='',r=7;const n=()=>(r=r*16807%2147483647)/2147483647;for(let i=0;i<90;i++)h+=`<circle cx="${n()*1200|0}" cy="${n()*430|0}" r="${(.6+n()*1.3).toFixed(1)}" opacity="${(.3+n()*.6).toFixed(2)}"/>`;document.getElementById('st').innerHTML=h}</script>
+</body></html>
