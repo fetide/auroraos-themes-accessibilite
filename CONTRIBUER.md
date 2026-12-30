@@ -10,7 +10,7 @@ Ouvre un ticket (onglet *Issues*) pour :
 - **signaler un problème**, avec une capture d'écran si possible ;
 - **proposer une idée**, pour ce dépôt ou pour AuroraOS : un besoin, une envie, quelque chose qui te gêne au quotidien. Pas besoin de savoir comment la réaliser.
 
-Un ticket est public : n'y mets pas d'information de santé ou personnelle que tu ne veux pas montrer.
+Un ticket est public : n'y mets pas d'information de santé ou personnelle que tu ne veux pas montrer. Pour en parler sans que ce soit public, écris à [AuroraOS-officiel@proton.me](mailto:AuroraOS-officiel@proton.me?subject=Accessibilit%C3%A9) : tes protections sont expliquées dans [M'écrire en confiance](README.md#mécrire-en-confiance).
 
 ## En proposant une modification
 

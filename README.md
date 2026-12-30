@@ -20,7 +20,7 @@ Cinq thèmes de couleur, des fenêtres façon verre, des filtres pour le daltoni
 
 **Dyslexie.** Deux niveaux d'espacement entre les lettres, les mots et les lignes, et la police OpenDyslexic en option. L'effet varie d'une personne à l'autre : chaque réglage s'essaie séparément.
 
-Ces outils ont été vérifiés par le calcul (`node tests/vision.js`), pas encore avec des personnes concernées. **Si tu es daltonien ou dyslexique, ton avis est précieux** : ouvre un ticket pour dire ce qui t'aide ou te gêne. Ils ne remplacent pas un avis médical.
+Ces outils ont été vérifiés par le calcul (`node tests/vision.js`), pas encore avec des personnes concernées. **Si tu es daltonien ou dyslexique, ton avis est précieux** : dis-moi ce qui t'aide ou te gêne, [par e-mail](#mécrire-en-confiance) ou dans un ticket, qui est public. Ils ne remplacent pas un avis médical.
 
 Sur un ordinateur sans carte graphique, un filtre de couleurs peut rendre les pages très animées moins fluides. La police et l'espacement n'ont pas cet effet.
 
@@ -30,9 +30,18 @@ Rien n'est encore fait : j'aimerais qu'Aurora comprenne un jour la langue des si
 
 **Tu signes ?** [Voir comment aider](https://fetide.github.io/auroraos-themes-accessibilite/presentation/#signes) ou écris à [AuroraOS-officiel@proton.me](mailto:AuroraOS-officiel@proton.me?subject=Langue%20des%20signes).
 
-- **Tu choisis qui lit ton message.** Une IA en ligne, Claude (de la société Anthropic), m'aide à lire les messages et à préparer mes réponses. Pour que je sois le seul à lire le tien, mets **(privé)** au début du titre : [écrire un message privé](mailto:AuroraOS-officiel@proton.me?subject=(priv%C3%A9)%20Langue%20des%20signes). Claude voit seulement ton adresse et le titre. Je lis ces messages seul : si j'en reçois beaucoup, ma réponse peut prendre plus de temps.
-- **Pas de vidéo ici** : tout le monde la verrait. Écris-moi d'abord, je te ferai lire et signer un accord simple, réservé aux personnes majeures.
+Pas de vidéo ici : tout le monde la verrait. Écris-moi d'abord, je te ferai lire et signer un accord simple, réservé aux personnes majeures.
+
+## M'écrire en confiance
+
+Daltonisme, dyslexie, surdité, difficulté à voir, à bouger, à parler, ou aucune gêne du tout : si tu as une idée ou un besoin, écris à [AuroraOS-officiel@proton.me](mailto:AuroraOS-officiel@proton.me?subject=Accessibilit%C3%A9).
+
+Les mêmes droits valent pour tout le monde, avec ou sans handicap.
+
+- **Tu choisis qui lit ton message.** Une IA en ligne, Claude (de la société Anthropic), m'aide à lire les messages et à préparer mes réponses. Pour que je sois le seul à lire le tien, mets **(privé)** au début du titre : [écrire un message privé](mailto:AuroraOS-officiel@proton.me?subject=(priv%C3%A9)%20AuroraOS). Claude voit seulement ton adresse et le titre. Je lis ces messages seul : si j'en reçois beaucoup, ma réponse peut prendre plus de temps.
+- **Tes messages ne sont pas publiés.** Je n'ai pas besoin de ton dossier médical. Avant 18 ans, écris avec l'accord d'un parent.
 - **Tu peux changer d'avis** : j'efface tes messages ou tes vidéos si tu le demandes. Si Aurora a déjà appris avec une vidéo, elle ne peut pas toujours l'oublier, mais cette vidéo ne servira plus.
+- **Attention aux faux messages** : je ne demande jamais de mot de passe ni de coordonnées bancaires, et je réponds seulement depuis cette adresse.
 
 ## Essayer
 
@@ -76,7 +85,7 @@ Toutes les couleurs sont aussi dans `palettes.json`.
 
 ## Participer
 
-**Une idée est une aide aussi**, autant qu'un don. Je suis seul sur ce projet et je ne peux pas penser à tout. Un avis, un problème repéré, une idée pour ce dépôt ou pour AuroraOS, une correction : tout est utile, même sans savoir programmer. Tout est expliqué dans [CONTRIBUER.md](CONTRIBUER.md).
+**Une idée est une aide aussi**, autant qu'un don. Je suis seul sur ce projet et je ne peux pas penser à tout. Un avis, un problème repéré, une idée pour ce dépôt ou pour AuroraOS, une correction : tout est utile, même sans savoir programmer. Tu peux ouvrir un ticket, qui est public, ou [m'écrire](#mécrire-en-confiance). Tout est expliqué dans [CONTRIBUER.md](CONTRIBUER.md).
 
 ## Et AuroraOS ?
 
