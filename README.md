@@ -20,11 +20,15 @@ Cinq thèmes de couleur, des fenêtres façon verre, des filtres pour le daltoni
 
 **Dyslexie.** Deux niveaux d'espacement entre les lettres, les mots et les lignes, et la police OpenDyslexic en option. L'effet varie d'une personne à l'autre : chaque réglage s'essaie séparément.
 
-**Langue des signes (en projet).** Rien n'est encore fait : j'aimerais qu'Aurora comprenne un jour la langue des signes, puis réponde en signant. Je veux construire cette partie avec des personnes sourdes et malentendantes. **Tu signes ?** [Voir comment aider](https://fetide.github.io/auroraos-themes-accessibilite/presentation/#signes) ou écris à [AuroraOS-officiel@proton.me](mailto:AuroraOS-officiel@proton.me?subject=Langue%20des%20signes). Merci de ne pas publier de vidéo ici : tout le monde la verrait.
-
-Les filtres et les aides à la lecture ont été vérifiés par le calcul (`node tests/vision.js`), pas encore avec des personnes concernées. **Si tu es daltonien ou dyslexique, ton avis est précieux** : ouvre un ticket pour dire ce qui t'aide ou te gêne. Ils ne remplacent pas un avis médical.
+Ces outils ont été vérifiés par le calcul (`node tests/vision.js`), pas encore avec des personnes concernées. **Si tu es daltonien ou dyslexique, ton avis est précieux** : ouvre un ticket pour dire ce qui t'aide ou te gêne. Ils ne remplacent pas un avis médical.
 
 Sur un ordinateur sans carte graphique, un filtre de couleurs peut rendre les pages très animées moins fluides. La police et l'espacement n'ont pas cet effet.
+
+## Langue des signes : en projet
+
+Rien n'est encore fait : j'aimerais qu'Aurora comprenne un jour la langue des signes, puis réponde en signant. Je veux construire cette partie avec des personnes sourdes et malentendantes.
+
+**Tu signes ?** [Voir comment aider](https://fetide.github.io/auroraos-themes-accessibilite/presentation/#signes) ou écris à [AuroraOS-officiel@proton.me](mailto:AuroraOS-officiel@proton.me?subject=Langue%20des%20signes). Merci de ne pas publier de vidéo ici : tout le monde la verrait.
 
 ## Essayer
 
