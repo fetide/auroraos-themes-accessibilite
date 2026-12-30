@@ -30,6 +30,8 @@ Rien n'est encore fait : j'aimerais qu'Aurora comprenne un jour la langue des si
 
 **Tu signes ?** [Voir comment aider](https://fetide.github.io/auroraos-themes-accessibilite/presentation/#signes) ou écris à [AuroraOS-officiel@proton.me](mailto:AuroraOS-officiel@proton.me?subject=Langue%20des%20signes). Merci de ne pas publier de vidéo ici : tout le monde la verrait.
 
+Je me fais aider par une IA, Claude, pour lire les messages et préparer mes réponses. Pour que je sois le seul à lire le tien, mets **(privé)** au début du titre : [écrire un message privé](mailto:AuroraOS-officiel@proton.me?subject=(priv%C3%A9)%20Langue%20des%20signes).
+
 ## Essayer
 
 Télécharge le projet et ouvre `index.html` dans ton navigateur : tu changes de thème, d'opacité et d'aides en direct.
