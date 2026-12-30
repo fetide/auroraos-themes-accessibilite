@@ -30,7 +30,7 @@ Rien n'est encore fait : j'aimerais qu'Aurora comprenne un jour la langue des si
 
 **Tu signes ?** [Voir comment aider](https://fetide.github.io/auroraos-themes-accessibilite/presentation/#signes) ou écris à [AuroraOS-officiel@proton.me](mailto:AuroraOS-officiel@proton.me?subject=Langue%20des%20signes).
 
-- **Tu choisis qui lit ton message.** Une IA en ligne, Claude (de la société Anthropic), m'aide à lire les messages et à préparer mes réponses. Pour que je sois le seul à lire le tien, mets **(privé)** au début du titre : [écrire un message privé](mailto:AuroraOS-officiel@proton.me?subject=(priv%C3%A9)%20Langue%20des%20signes). Claude voit seulement ton adresse et le titre.
+- **Tu choisis qui lit ton message.** Une IA en ligne, Claude (de la société Anthropic), m'aide à lire les messages et à préparer mes réponses. Pour que je sois le seul à lire le tien, mets **(privé)** au début du titre : [écrire un message privé](mailto:AuroraOS-officiel@proton.me?subject=(priv%C3%A9)%20Langue%20des%20signes). Claude voit seulement ton adresse et le titre. Je lis ces messages seul : si j'en reçois beaucoup, ma réponse peut prendre plus de temps.
 - **Pas de vidéo ici** : tout le monde la verrait. Écris-moi d'abord, je te ferai lire et signer un accord simple, réservé aux personnes majeures.
 - **Tu peux changer d'avis** : j'efface tes messages ou tes vidéos si tu le demandes. Si Aurora a déjà appris avec une vidéo, elle ne peut pas toujours l'oublier, mais cette vidéo ne servira plus.
 
